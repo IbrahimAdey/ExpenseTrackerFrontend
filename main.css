@@ -1,0 +1,50 @@
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #f8ffae 0%, #43c6ac 100%);
+    min-height: 100vh;
+    margin: 0;
+    padding: 0;
+}
+.view {
+    max-width: 400px;
+    margin: 40px auto;
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.1);
+    padding: 32px 24px;
+}
+input, button {
+    display: block;
+    width: 100%;
+    margin-bottom: 16px;
+    padding: 10px;
+    border-radius: 6px;
+    border: 1px solid #ddd;
+}
+button {
+    background: #43c6ac;
+    color: #fff;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+}
+button:hover {
+    background: #191654;
+}
+a {
+    color: #43c6ac;
+    text-decoration: none;
+}
+a:hover {
+    text-decoration: underline;
+}
+#expense-list {
+    list-style: none;
+    padding: 0;
+}
+#expense-list li {
+    background: #f8ffae;
+    margin-bottom: 8px;
+    padding: 8px;
+    border-radius: 6px;
+}
